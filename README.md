@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=lekshme13&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=lekshme13&mode=dark&v=2026-11-11" width="100%" alt="About Rajalekshmi Anil: Cybersecurity research intern" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=lekshme13&mode=dark&v=2026-11-11" width="100%" alt="About Rajalekshmi Anil: hyper" />
 </picture>
 
 <p align="center">
